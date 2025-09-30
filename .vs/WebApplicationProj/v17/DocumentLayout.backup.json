@@ -1,0 +1,637 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\customer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:customer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\employeedashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:employeedashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\managerdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:managerdashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\orderstock.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:orderstock.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\addemployee.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:addemployee.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\stocklist.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:stocklist.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\stocklist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:stocklist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\employeedashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:employeedashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\addproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:addproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\addemployee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:addemployee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|c:\\users\\hp\\desktop\\i211195_i211148_dblab_finaldelivervable\\web.config.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:web.config.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\salesorder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:salesorder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\sellproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:sellproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\stockreport.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:stockreport.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\stockreport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:stockreport.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\customer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:customer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\purchaseorder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:purchaseorder.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\purchaseorder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:purchaseorder.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\updateemployee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:updateemployee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\updateproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:updateproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\employeelist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:employeelist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\deleteemployee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:deleteemployee.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\productlist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:productlist.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\deleteproductfrominventory.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:deleteproductfrominventory.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\orderstock.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:orderstock.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\employeelist.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:employeelist.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\productlist.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:productlist.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\deleteproductfrominventory.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:deleteproductfrominventory.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\deleteproductfrominventory.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:deleteproductfrominventory.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\addproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:addproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\addproduct.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:addproduct.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\updateproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:updateproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\stocklist.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:stocklist.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F93B091A-D684-4843-99E7-0CC38273D39D}|WebApplicationProj.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeDashboard.aspx.cs",
+              "RelativeToolTip": "EmployeeDashboard.aspx.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SalesOrder.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\SalesOrder.aspx.cs",
+              "RelativeDocumentMoniker": "SalesOrder.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\SalesOrder.aspx.cs",
+              "RelativeToolTip": "SalesOrder.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Customer.aspx.cs",
+              "RelativeDocumentMoniker": "Customer.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Customer.aspx.cs",
+              "RelativeToolTip": "Customer.aspx.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAzwAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderStock.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\OrderStock.aspx",
+              "RelativeDocumentMoniker": "OrderStock.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\OrderStock.aspx",
+              "RelativeToolTip": "OrderStock.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-31T03:57:35.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ManagerDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\ManagerDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "ManagerDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\ManagerDashboard.aspx.cs",
+              "RelativeToolTip": "ManagerDashboard.aspx.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBConnection.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DBConnection.cs",
+              "RelativeDocumentMoniker": "DBConnection.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DBConnection.cs",
+              "RelativeToolTip": "DBConnection.cs",
+              "ViewState": "AgIAAAIAAAAgMzMzMzMbwBMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\login.aspx",
+              "RelativeDocumentMoniker": "login.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\login.aspx",
+              "RelativeToolTip": "login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-31T03:57:35.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeDashboard.aspx",
+              "RelativeDocumentMoniker": "EmployeeDashboard.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeDashboard.aspx",
+              "RelativeToolTip": "EmployeeDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-31T03:57:35.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEmployee.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddEmployee.aspx",
+              "RelativeDocumentMoniker": "AddEmployee.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddEmployee.aspx",
+              "RelativeToolTip": "AddEmployee.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-31T03:57:35.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddProduct.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddProduct.aspx",
+              "RelativeDocumentMoniker": "AddProduct.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddProduct.aspx",
+              "RelativeToolTip": "AddProduct.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-31T03:57:35.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StockList.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockList.aspx",
+              "RelativeDocumentMoniker": "StockList.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockList.aspx",
+              "RelativeToolTip": "StockList.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-31T03:57:35.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddEmployee.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddEmployee.aspx.cs",
+              "RelativeDocumentMoniker": "AddEmployee.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddEmployee.aspx.cs",
+              "RelativeToolTip": "AddEmployee.aspx.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockList.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockList.aspx.cs",
+              "RelativeDocumentMoniker": "StockList.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockList.aspx.cs",
+              "RelativeToolTip": "StockList.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:34.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\login.aspx.cs",
+              "RelativeDocumentMoniker": "login.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\login.aspx.cs",
+              "RelativeToolTip": "login.aspx.cs",
+              "ViewState": "AgIAADcAAACgmZmZmZktwEcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StockReport.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockReport.aspx",
+              "RelativeDocumentMoniker": "StockReport.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockReport.aspx",
+              "RelativeToolTip": "StockReport.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SellProduct.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\SellProduct.aspx.cs",
+              "RelativeDocumentMoniker": "SellProduct.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\SellProduct.aspx.cs",
+              "RelativeToolTip": "SellProduct.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-31T03:57:35.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Web.config.xml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Web.config.xml",
+              "RelativeDocumentMoniker": "Web.config.xml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Web.config.xml",
+              "RelativeToolTip": "Web.config.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2024-12-31T04:39:44.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StockReport.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockReport.aspx.cs",
+              "RelativeDocumentMoniker": "StockReport.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockReport.aspx.cs",
+              "RelativeToolTip": "StockReport.aspx.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAuwBsAAAB0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Customer.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Customer.aspx",
+              "RelativeDocumentMoniker": "Customer.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Customer.aspx",
+              "RelativeToolTip": "Customer.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PurchaseOrder.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\PurchaseOrder.aspx",
+              "RelativeDocumentMoniker": "PurchaseOrder.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\PurchaseOrder.aspx",
+              "RelativeToolTip": "PurchaseOrder.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PurchaseOrder.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\PurchaseOrder.aspx.cs",
+              "RelativeDocumentMoniker": "PurchaseOrder.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\PurchaseOrder.aspx.cs",
+              "RelativeToolTip": "PurchaseOrder.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateEmployee.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\UpdateEmployee.aspx",
+              "RelativeDocumentMoniker": "UpdateEmployee.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\UpdateEmployee.aspx",
+              "RelativeToolTip": "UpdateEmployee.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateProduct.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\UpdateProduct.aspx",
+              "RelativeDocumentMoniker": "UpdateProduct.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\UpdateProduct.aspx",
+              "RelativeToolTip": "UpdateProduct.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeeList.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeList.aspx",
+              "RelativeDocumentMoniker": "EmployeeList.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeList.aspx",
+              "RelativeToolTip": "EmployeeList.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DeleteEmployee.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteEmployee.aspx",
+              "RelativeDocumentMoniker": "DeleteEmployee.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteEmployee.aspx",
+              "RelativeToolTip": "DeleteEmployee.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductList.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\ProductList.aspx",
+              "RelativeDocumentMoniker": "ProductList.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\ProductList.aspx",
+              "RelativeToolTip": "ProductList.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DeleteProductFromInventory.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteProductFromInventory.aspx",
+              "RelativeDocumentMoniker": "DeleteProductFromInventory.aspx",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteProductFromInventory.aspx",
+              "RelativeToolTip": "DeleteProductFromInventory.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000192|",
+              "WhenOpened": "2024-12-31T03:57:35.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderStock.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\OrderStock.aspx.cs",
+              "RelativeDocumentMoniker": "OrderStock.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\OrderStock.aspx.cs",
+              "RelativeToolTip": "OrderStock.aspx.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAA1wE4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmployeeList.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeList.aspx.cs",
+              "RelativeDocumentMoniker": "EmployeeList.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\EmployeeList.aspx.cs",
+              "RelativeToolTip": "EmployeeList.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ProductList.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\ProductList.aspx.cs",
+              "RelativeDocumentMoniker": "ProductList.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\ProductList.aspx.cs",
+              "RelativeToolTip": "ProductList.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DeleteProductFromInventory.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteProductFromInventory.aspx.designer.cs",
+              "RelativeDocumentMoniker": "DeleteProductFromInventory.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteProductFromInventory.aspx.designer.cs",
+              "RelativeToolTip": "DeleteProductFromInventory.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DeleteProductFromInventory.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteProductFromInventory.aspx.cs",
+              "RelativeDocumentMoniker": "DeleteProductFromInventory.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\DeleteProductFromInventory.aspx.cs",
+              "RelativeToolTip": "DeleteProductFromInventory.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AddProduct.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddProduct.aspx.cs",
+              "RelativeDocumentMoniker": "AddProduct.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddProduct.aspx.cs",
+              "RelativeToolTip": "AddProduct.aspx.cs",
+              "ViewState": "AQIAAEkAAAAAAAAAAAAAAGMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddProduct.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddProduct.aspx.designer.cs",
+              "RelativeDocumentMoniker": "AddProduct.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\AddProduct.aspx.designer.cs",
+              "RelativeToolTip": "AddProduct.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAI8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateProduct.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\UpdateProduct.aspx.cs",
+              "RelativeDocumentMoniker": "UpdateProduct.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\UpdateProduct.aspx.cs",
+              "RelativeToolTip": "UpdateProduct.aspx.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-31T03:57:35.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "StockList.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockList.aspx.designer.cs",
+              "RelativeDocumentMoniker": "StockList.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\i211195_i211148_DBlab_FinalDelivervable\\StockList.aspx.designer.cs",
+              "RelativeToolTip": "StockList.aspx.designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001384|",
+              "WhenOpened": "2024-12-31T03:57:35.691Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
